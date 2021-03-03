@@ -1,8 +1,3 @@
-[![Back Home](https://img.shields.io/badge/Zurück--Hauptseite-blueviolet)](https://iqb-berlin.github.io/)
-
-![Back Home](https://img.shields.io/badge/Aktuelles--Wiki-TestcenterFrontend-brightgreen)
-
----
 Willkommen im Wiki der Web-Anwendung IQB-Testcenter Frontend!
 
 Diese Seiten entstehen schrittweise und sollen Interessierte dabei unterstützen, das IQB-Testcenter zu installieren, zu konfigurieren und dann zu nutzen.
