@@ -1,3 +1,9 @@
+[![Back Home](https://img.shields.io/badge/Zurück--KapTBAEinführung-blue)](https://github.com/iqb-berlin/iqb-berlin.github.io/wiki/1.2-Testcenter-Frontend)
+
+![Back Home](https://img.shields.io/badge/Haupt--Kapitel-Testcenterfrontend-brightgreen)
+
+---
+
 Bei der Definition der Anmeldung zur Durchführung eines Tests können verschiedene Modi gewählt werden. Die Testhefte bleiben unverändert, es wird nur ein Modus für eine spezielle Testperson festgelegt. Verschiedene Anmeldungen können also mit denselben Testheften zu unterschiedlichem Verhalten führen.
 
 ## Wo wird das festgelegt?
